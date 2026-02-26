@@ -1,0 +1,79 @@
+# ContentUuids
+
+ContentUuids
+ContentUuids class
+Content Guids of RenderContent provided by the RDK SDK. These Guids can be used to check against RenderContent.TypeId.
+
+### Derived Classes:
+
+Namespace: Rhino.Render
+
+## Constructors (1)
+
+ContentUuids()
+Initializes a new instance of the ContentUuids class
+
+## Properties (61)
+
+AddTextureType
+AdvancedDotTextureType
+BasicEnvironmentCCI
+BasicEnvironmentType
+BasicMaterialCCI
+BasicMaterialType
+BitmapTextureType
+BlendMaterialCCI
+BlendMaterialType
+BlendTextureType
+CompositeMaterialCCI
+CompositeMaterialType
+CrossHatchBumpTexture
+CubeMapTextureType
+DefaultEnvironmentInstance
+DefaultMaterialInstance
+DisplayAttributeMaterialType
+DotBumpTexture
+DoubleSidedMaterialType
+EmissionMaterialType
+ExposureTextureType
+EXRTextureType
+FBmTextureType
+GemMaterialType
+GlassMaterialType
+GradientTextureType
+GraniteTextureType
+GridTextureType
+GritBumpTexture
+HatchBumpTexture
+HDRTextureType
+LeatherBumpTexture
+MarbleTextureType
+MaskTextureType
+MetalMaterialType
+MultiplyTextureType
+NoiseTextureType
+PaintMaterialType
+PerlinMarbleTextureType
+PerturbingTextureType
+PhysicallyBasedMaterialType
+PhysicalSkyTextureType
+PictureMaterialType
+PlasterMaterialType
+PlasticMaterialType
+ProjectionChangerTextureType
+RealtimeDisplayMaterialType
+ResampleTextureType
+SimpleBitmapTextureType
+SingleColorTextureType
+SpeckleBumpTexture
+StuccoTextureType
+Texture2DCheckerTextureType
+Texture3DCheckerTextureType
+TextureAdjustmentTextureType
+TileTextureType
+TurbulenceTextureType
+V8BlendMaterialType
+Rhino V8 Blend material type Guid
+WavesTextureType
+WoodBumpTexture
+WoodTextureType

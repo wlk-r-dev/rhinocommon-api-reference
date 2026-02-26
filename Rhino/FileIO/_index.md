@@ -1,0 +1,207 @@
+# Rhino.FileIO
+
+## Types (199)
+
+- [[BinaryArchiveException]] — Thrown by BinaryArchiveReader and BinaryArchiveWriter classes when an IO error has occurred.
+- [[BinaryArchiveFile]]
+- [[BinaryArchiveMode]]
+- [[BinaryArchiveReader]] — Represents an entity that is capable of reading a binary archive and instantiating strongly-typed objects.
+- [[BinaryArchiveWriter]] — Represents an entity that is able to write data to an archive.
+- [[CommonComponentTable<T>]] — Provides a base table type that encompasses all document tables, both in RhinoDoc and File3dm.
+- [[ContentHash]] — Contains information that is useful to uniquely identify an object. This object is immutable.
+- [[DracoColorFormat]] — Color format for vertex colors
+- [[DracoCompression]] — Google Draco compression for mesh and point cloud data
+- [[DracoCompressionOptions]] — Options for applying Draco compression
+- [[File3dm]] — Represents a 3dm file, which is stored using the OpenNURBS file standard.  
+The 3dm format is the main Rhinoceros storag
+- [[File3dm.ObjectTypeFilter]]
+- [[File3dm.TableTypeFilter]]
+- [[File3dmCommonComponentTable<T>]] — Provides a base table type that is shared among all File3dm tables.
+- [[File3dmCurvePiping]] — Represents the curve piping attached to file3dm object attributes.
+- [[File3dmCurvePiping.CapTypes]] — Defines how the pipe is capped at the ends.
+- [[File3dmDimStyleTable]] — Provides access to annotation styles in the 3dm file.
+- [[File3dmDisplacement]] — Represents the displacement attached to file3dm object attributes.
+- [[File3dmDisplacement.SweepResolutionFormulas]] — Formula to use to calculate sweep resolution from initial quality.
+- [[File3dmEdgeSoftening]] — Represents the edge softening attached to file3dm object attributes.
+- [[File3dmEmbeddedFile]]
+- [[File3dmEmbeddedFiles]]
+- [[File3dmGroupTable]] — Provides access to groups in the 3dm file.
+- [[File3dmHatchPatternTable]] — Provides access to hatch pattern definitions in the 3dm file.
+- [[File3dmInstanceDefinitionTable]] — Provides access to instance (block) definitions in the 3dm file.
+- [[File3dmLayerTable]] — Provides access to layers in the 3dm file.
+- [[File3dmLinetypeTable]] — Provides access to Linetypes in the 3dm file.
+- [[File3dmMaterialTable]] — Provides access to materials in the 3dm file.
+- [[File3dmMeshModifiers]] — Represents the mesh modifiers attached to file3dm object attributes.
+- [[File3dmNamedConstructionPlanes]] — Provides access to named construction planes in the 3dm file.
+- [[File3dmNotes]] — Represents the notes information stored in a 3dm file.
+- [[File3dmObject]] — Used to store geometry table object definition and attributes in a File3dm.
+- [[File3dmObjectTable]] — Represents a simple object table for a file that is open externally.  
+This class mimics Rhino.DocObjects.Tables.ObjectT
+- [[File3dmPlugInData]] — Represents custom plug-in data, in the 3dm file, written by a plug-in.
+- [[File3dmPlugInDataTable]] — Table of custom data provided by plug-ins
+- [[File3dmRenderContent]]
+- [[File3dmRenderEnvironment]]
+- [[File3dmRenderEnvironments]]
+- [[File3dmRenderMaterial]]
+- [[File3dmRenderMaterials]]
+- [[File3dmRenderTexture]]
+- [[File3dmRenderTextures]]
+- [[File3dmSettings]] — General settings in a 3dm file.
+- [[File3dmShutLining]] — Represents the shut-lining attached to file3dm object attributes.
+- [[File3dmStringTable]] — Provides access to document strings in the 3dm file.
+- [[File3dmThickening]] — Represents the thickening attached to file3dm object attributes.
+- [[File3dmTypeCodes]] — Typecode format 4 bytes long <pre>x xxxxxxxxxxxxxxx,x xxx xxxx xxxx x x xx  
+| |               | |               | |  | 
+- [[File3dmViewTable]] — Provides access to views in the 3dm file.
+- [[File3dmWriteOptions]] — Options used by File3dm.Write
+- [[File3ds]] — Support for writing 3ds file format
+- [[File3dsReadOptions]] — Options for reading a 3ds file
+- [[File3dsWriteOptions]] — Options for writing a 3ds file
+- [[File3mf]] — Support for writing 3mf file format
+- [[File3mfWriteOptions]] — Options for writing a 3mf file
+- [[FileAi]] — Support for writing ai file format
+- [[FileAiReadOptions]] — Options for reading a AI file (old ai files, ps not pdf)
+- [[FileAiReadOptions.Units]]
+- [[FileAiWriteOptions]] — Options for writing a ai file
+- [[FileAiWriteOptions.Units]]
+- [[FileAmf]] — Support for writing amf file format
+- [[FileAmfWriteOptions]] — Options for writing a amf file
+- [[FileCd]] — Support for writing CD file format
+- [[FileCdWriteOptions]] — Options for writing a CD file
+- [[FileCsv]] — Support for writing Csv file format
+- [[FileCsvWriteOptions]] — Options for writing a Csv file. Set any value you want included in the output to true. With the exception of Header and 
+- [[FileDgn]] — Support for writing Dgn file format
+- [[FileDgnReadOptions]] — Options for reading a Dgn file
+- [[FileDst]] — Support for writing dst file format
+- [[FileDstReadOptions]] — Options for reading a Dst file
+- [[FileDwg]] — Support for writing DWG file format
+- [[FileDwgReadOptions]] — Options for reading a DWG file
+- [[FileDwgReadOptions.MeshPrecisionMode]]
+- [[FileDwgWriteOptions]] — Options for writing a DWG file
+- [[FileDwgWriteOptions.AutocadVersion]] — AutoCAD version format to write to
+- [[FileDwgWriteOptions.ColorMethodType]]
+- [[FileDwgWriteOptions.ExportArcMode]]
+- [[FileDwgWriteOptions.ExportLineMode]]
+- [[FileDwgWriteOptions.ExportMeshMode]]
+- [[FileDwgWriteOptions.ExportPolycurveMode]]
+- [[FileDwgWriteOptions.ExportPolylineMode]]
+- [[FileDwgWriteOptions.ExportSplineMode]]
+- [[FileDwgWriteOptions.ExportSurfaceMode]]
+- [[FileDwgWriteOptions.FlattenMode]]
+- [[FileEps]] — Support for reading eps file format
+- [[FileEpsReadOptions]] — Options for reading a AI file (old ai files, ps not pdf)
+- [[FileEpsReadOptions.Units]]
+- [[FileFbx]] — Support for writing Fbx file format
+- [[FileFbxReadOptions]] — Options for reading a Fbx file
+- [[FileFbxWriteOptions]] — Options for writing a Fbx file
+- [[FileFbxWriteOptions.FileType]]
+- [[FileFbxWriteOptions.MaterialType]]
+- [[FileFbxWriteOptions.ObjectType]]
+- [[FileFindPreference]] — Defines options for file search.
+- [[FileGHS]] — Support for reading eps file format
+- [[FileGHSReadOptions]] — Options for reading a GHS file
+- [[FileGHSReadOptions.ReadViewType]]
+- [[FileGltf]] — Support for writing glTF file format
+- [[FileGltfWriteOptions]] — Options used when writing a glTF file
+- [[FileGltfWriteOptions.SubDMeshing]] — Determines whether the surface or control net of a SubD object is used to generate a mesh
+- [[FileGts]] — Support for writing Gts file format
+- [[FileGtsWriteOptions]] — Options for writing a Gts file
+- [[FileIgs]] — Support for writing Igs file format
+- [[FileIgsWriteOptions]] — Options for writing a Igs file
+- [[FileIgsWriteOptions.EolMode]]
+- [[FileIgsWriteOptions.IgesStringTypeMode]]
+- [[FileIgsWriteOptions.IgeswVersionMode]]
+- [[FileIgsWriteOptions.MaxDegreeMode]]
+- [[FileIgsWriteOptions.MeshesMode]]
+- [[FileIgsWriteOptions.PointObjectsMode]]
+- [[FileIgsWriteOptions.PolySurfacesMode]]
+- [[FileIgsWriteOptions.SolidsMode]]
+- [[FileIgsWriteOptions.SurfacesMode]]
+- [[FileLwo]] — Support for writing lwo file format
+- [[FileLwoReadOptions]] — Options for reading a Lwo file
+- [[FileLwoWriteOptions]] — Options for writing a Lwo file
+- [[FileObj]] — Support for obj file format
+- [[FileObjReadOptions]] — Options used when reading an obj file.
+- [[FileObjReadOptions.UseObjGsAs]] — Determines how "g"s in the obj file will be interpreted on import
+- [[FileObjReadOptions.UseObjOsAs]]
+- [[FileObjWriteOptions]]
+- [[FileObjWriteOptions.AsciiEol]] — End of Line
+- [[FileObjWriteOptions.CurveType]] — Type of curve used for trimmed surfaces
+- [[FileObjWriteOptions.GeometryType]] — (trimmed) NURBS surfaces may be exported as either NURBS or meshes
+- [[FileObjWriteOptions.NGons]]
+- [[FileObjWriteOptions.ObjGroupNames]]
+- [[FileObjWriteOptions.ObjObjectNames]]
+- [[FileObjWriteOptions.PolylineExportType]] — Determines how polylines will be written to the file
+- [[FileObjWriteOptions.SubDMeshing]] — Determines whether the surface or control net of a SubD object is used to generate a mesh
+- [[FileObjWriteOptions.VertexWelding]] — Determines how/if vertexes of the mesh in Rhino will be modified in the output
+- [[FileObjWriter.ObjGroupComparer]]
+- [[FileObjWriter.ObjLayerComparer]]
+- [[FileObjWriter.ObjRhinoObject]]
+- [[FileObjWriter.RhinoObjectMesh]]
+- [[FilePdf]] — Support for PDF file format
+- [[FilePdfEventArgs]] — Used for events that are fired while constructing/saving a PDF
+- [[FilePdfReadOptions]] — Options for reading a PDF file
+- [[FilePdfReadOptions.PDF_UNITS]]
+- [[FilePly]] — Support for ply file format
+- [[FilePlyReadOptions]] — Options for reading a PLY file
+- [[FilePlyWriteOptions]]
+- [[FilePov]] — Support for writing POV file format
+- [[FilePovWriteOptions]] — Options for writing a POV file
+- [[FileRaw]] — Support for writing Raw file format
+- [[FileRawReadOptions]] — Options for reading a Raw file
+- [[FileRawWriteOptions]] — Options for writing a Raw file
+- [[FileReadOptions]]
+- [[FileReference]] — Manages a reference to an existing or non-existing file, using either or both absolute or relative paths. Once construct
+- [[FileReferenceStatus]] — Enumerates a list of file statuses.
+- [[FileSat]] — Support for writing Sat file format
+- [[FileSatWriteOptions]] — Options used when writing a Sat file
+- [[FileSatWriteOptions.SatTypes]] — Sat export types. Flavors of sat file that are suitable for a particular application or version of acis sat.
+- [[FileSkp]] — Support for writing Skp file format
+- [[FileSkpReadOptions]] — Options used when reading a Skp file
+- [[FileSkpWriteOptions]] — Options used when writing a Skp file
+- [[FileSkpWriteOptions.SketchUpVersion]] — SketchUp Versions
+- [[FileSlc]] — Support for writing slice (SLC) file format
+- [[FileSlcWriteOptions]] — Options used when writing a SLC file
+- [[FileStl]] — Support for writing STL file format
+- [[FileStlReadOptions]] — Options for reading a STL file
+- [[FileStlWriteOptions]] — Options for writing a STL file
+- [[FileStp]] — Support for writing STEP (STP) file format
+- [[FileStpReadOptions]] — Options used when reading a STP file
+- [[FileStpWriteOptions]] — Options used when writing a STP file
+- [[FileStpWriteOptions.StepSchema]] — Step schema.
+- [[FileSvg]] — Support for writing Svg file format
+- [[FileSvgReadOptions]] — Options used when reading a Svg file
+- [[FileSvgReadOptions.ImportFillMode]]
+- [[FileSW]]
+- [[FileSwReadOptions]] — Options used when reading a SW file
+- [[FileTxt]] — Support for writing Txt (points) file format
+- [[FileTxtReadOptions]] — Options for writing a Txt file.
+- [[FileTxtReadOptions.DelimiterMode]]
+- [[FileTxtWriteOptions]] — Options for writing a Txt file.
+- [[FileTxtWriteOptions.DelimiterMode]]
+- [[FileType]]
+- [[FileUdo]] — Support for writing Moray UDO file format
+- [[FileUdoWriteOptions]] — Options for writing a Moray UDO file
+- [[FileUsd]] — Support for writing USD file format
+- [[FileUsdWriteOptions]] — Options for writing a USD file
+- [[FileVda]] — Support for writing Igs file format
+- [[FileVdaWriteOptions]] — Options for writing a Vda file
+- [[FileVrml]] — Support for writing wrl file format
+- [[FileVrmlWriteOptions]] — Options for writing a wrl file
+- [[FileWriteOptions]]
+- [[FileX_T]] — Support for writing X_T file format
+- [[FileX_TWriteOptions]] — Options used when writing a X_T file
+- [[FileX_TWriteOptions.X_T_Types]] — X_T export types. Flavors of x_t file that are suitable for a particular application or version of parsolid x_t.
+- [[FileX3dv]] — Support for writing x3dv file format
+- [[FileX3dvWriteOptions]] — Options for writing a x3dv file
+- [[FileXaml]] — Support for writing Xaml file format
+- [[FileXamlWriteOptions]] — Options for writing a Xaml file
+- [[FileXamlWriteOptions.AnimationMode]]
+- [[ICommonComponentTable]] — Provides methods to use all File3dm and RhinoDoc tables under the same contract. Do not derive from this interface. This
+- [[ImageFile]] — Support functions for image files
+- [[ManifestTable]] — Maintains an index to every model component that is in the 3dm file. This is the "more comprehensive" table that contain
+- [[NameHash]] — Contains information that is useful to uniquely identify an object name. This object is immutable.
+- [[SerializationOptions]] — Contains options for serializing -or storing- data, such as Rhino version, user data, and meshes.
+- [[SHA1OpenNURBS]] — Provides the OpenNURBS implementation of SHA1.  
+This class is provided only with the purpose of hashing. It is not mean
+- [[TextLog]] — Used for collecting text data

@@ -1,0 +1,183 @@
+# Rhino.Render
+
+## Types (179)
+
+- [[AddCustomUISections]] — This class contains the event to add custom ui sections when the content ui is created.
+- [[AddCustomUISectionsEventArgs]] — Used as Rhino.Render Custom Events args.
+- [[AsyncRenderContext]] — \ingroup rhino_render Inherit from AsyncRenderContext to be able to create asynchronous render engine implementations th
+- [[CachedTextureCoordinates]] — Used for cached texture coordinates
+- [[City]] — City
+- [[ComponentOrders]] — Pixel component order for channels in the RenderWindow and PostEffects.
+- [[ContentCollectionIterator]] — An iterator for the RenderContentCollection
+- [[ContentUndoBlocker]]
+- [[ContentUndoHelper]] — Content undo helper to be used with "using {}" to enclose a block of changes.
+- [[ContentUuids]] — Content Guids of RenderContent provided by the RDK SDK.  These Guids can be used to check against RenderContent.TypeId.
+- [[ConvertibleExtensions]] — Extension methods for IConvertible that work when an object is a Variant.
+- [[CrcRenderHashFlags]]
+- [[CreatePreviewEventArgs]] — Used in RenderPlugIn virtual CreatePreview function
+- [[CreatePreviewEventArgs.SceneObject]]
+- [[CreatePreviewReason]] — Reason the content preview is being generated
+- [[CreateTexture2dPreviewEventArgs]]
+- [[CustomRenderContentAttribute]] — Attributes for RenderContent
+- [[CustomRenderMeshProvider]] — You must call CustomRenderMeshProvider.RegisterProviders() from your plug-ins OnLoad override for each assembly containi
+- [[CustomRenderMeshProvider2]]
+- [[Decal]] — Represents a decal, or a picture that can be moved on an object.
+- [[DecalCreateParams]] — Used by RhinoObject.AddDecal() to create and add a decal
+- [[DecalMapping]]
+- [[DecalProjection]]
+- [[Decals]] — Represents all the decals of an object.
+- [[Dithering]] — This is the interface to dithering settings.
+- [[Dithering.Methods]] — Dithering algorithm.
+- [[DocumentOrFreeFloatingBase]] — Base class for Rhino.Render objects that are owned by the document, or can be delivered separately from other functions.
+- [[DynamicIconUsage]]
+- [[ExtensionMethods]]
+- [[FilterContentByUsage]] — Content collection filter value
+- [[FreeFloatingBase]] — Base class for Rhino.Render objects that are owned by the document, or can be delivered separately from other functions.
+- [[GroundPlane]] — Represents an infinite plane for implementation by renderers. See <b>Rhino.PlugIns.RenderPlugIn.SupportsFeature</b> .
+- [[ICurrentEnvironment]]
+- [[ICurrentEnvironment_Get]]
+- [[ImageFile]] — Controls interaction with RDK render image files
+- [[ImageFileEvent]]
+- [[ImageFileEventArgs]]
+- [[IRhRdkPreviewSceneServer_eRotationType]] — c# version of IRhRdkPreviewSceneServer eRotationType enum
+- [[it_strategy]] — Defines the collection type to iterate.
+- [[LightArray]]
+- [[LightManagerSupport]] — Base class for implementing custom light managers in .NET
+- [[LightManagerSupportClient]]
+- [[LightMangerSupportCustomEvent]] — LightMangerSupportCustomEvent
+- [[LinearWorkflow]] — This is the interface to linear workflow settings.
+- [[MappingTag]] — Holds texture mapping information.
+- [[MetaDataProxy]] — ProxyClass for MetaData
+- [[NamedValue]]
+- [[PhysicallyBasedMaterial]]
+- [[PhysicallyBasedMaterial.ParametersNames]] — Helper class with fields containing the names of fields available in our PBR implementation.
+- [[PixelBuffer]]
+- [[PreviewAppearance]] — PreviewAppearance class
+- [[PreviewBackground]] — PreviewBackGround takes care of construction and destruction of PreviewLight
+- [[PreviewGeometry]] — PreviewAppearance takes care of construction and destruction of PreviewGeometry
+- [[PreviewJobSignature]] — Preview Job Signature is a specific identifier for a specific rendered preview
+- [[PreviewLighting]] — PreviewAppearance takes care of construction and destruction of PreviewLight
+- [[PreviewRenderedEventArgs]] — PreviewRenderedEventArgs is raised when a content preview has been rendered
+- [[PreviewSceneQuality]] — Quality levels when creating preview images
+- [[PreviewSceneServer]] — PreviewSceneServer
+- [[Projection]] — When a mapping primitive, like a plane, sphere, box, or cylinder, is used, there are two projection options. If m_type =
+- [[ProxyTypes]] — Defines the proxy type of the render content
+- [[RdkUndo]] — RdkUndo class, which is used to get the RdkUndoRecord
+- [[RdkUndoRecord]] — RdkUndoRecord class
+- [[RealtimeDisplayMode]] — Base class for implementing real-time display modes in .NET.  Pay special attention that in StartRenderer the RenderWind
+- [[RealtimeDisplayMode.DisplayPipelineSettingsChangedEventArgs]]
+- [[RealtimeDisplayMode.DrawMiddlegroundEventArgs]]
+- [[RealtimeDisplayMode.HudMaxPassesChangedEventArgs]]
+- [[RealtimeDisplayMode.InitFramebufferEventArgs]]
+- [[RealtimeDisplayModeClassInfo]] — Class information obligatory for registering RealtimeDisplayMode implementations.
+- [[RenderChannels]] — Render Channels. This corresponds to the user's settings in the Rendering panel.
+- [[RenderChannels.Modes]] — Mode.
+- [[RenderContent]] — Base class for all RenderContent - RenderMaterial, RenderTexture and RenderEnvironment  Contents have a unique type id w
+- [[RenderContent.ChangeContexts]] — Context of a change to content parameters.
+- [[RenderContent.ContentInstanceBrowserButtons]] — Specifies optional buttons for ShowContentInstanceBrowser().
+- [[RenderContent.EmbedFilesChoice]] — Used by SaveToFile
+- [[RenderContent.ExtraRequirementsSetContexts]]
+- [[RenderContent.MatchDataResult]] — Return values for MatchData function
+- [[RenderContent.ShowContentChooserFlags]]
+- [[RenderContentChangedEventArgs]] — EventArgs for the RenderContentChanged event
+- [[RenderContentChangeReason]] — Enumeration denoting type of change for attach or detach.
+- [[RenderContentCollection]] — A collection of Render content
+- [[RenderContentEventArgs]] — Event args for RenderContent
+- [[RenderContentFieldChangedEventArgs]] — EventArgs for the RenderContentFieldChanged event
+- [[RenderContentKind]] — Defines constant values for all render content kinds, such as material, environment or texture.
+- [[RenderContentKindList]] — Models a collection of kinds.
+- [[RenderContentManager]] — RenderContentManager's RestoreRenderContents method unpacks the default render contents from the from the application an
+- [[RenderContentSerializer]] — Used to import and export custom render content such as materials, environments and textures.  You must override RenderP
+- [[RenderContentSerializer.LoadMultipleFlags]]
+- [[RenderContentStyles]]
+- [[RenderContentTableEventForwarder.RenderContentTableEventArgs]]
+- [[RenderContentType]] — Represents one of the render content types registered with Rhino.
+- [[RenderEndEventArgs]] — Contains information about why OnRenderEnd was called
+- [[RenderEnvironment]]
+- [[RenderEnvironment.Usage]]
+- [[RenderEnvironmentTable]]
+- [[Rendering.CommandFilters]]
+- [[Rendering.SessionState]]
+- [[Rendering.StatusTexts]]
+- [[RenderingCommand.MenuCategories]]
+- [[RenderingCommand.States]]
+- [[RenderingHistogram.HistogramFlags]]
+- [[RenderingHistogram.HistogramType]]
+- [[RenderingPostEffectCommand.States]]
+- [[RenderingPostEffectEventInfo.EventInfoType]]
+- [[RenderMaterial]]
+- [[RenderMaterial.AssignToBlockChoices]]
+- [[RenderMaterial.AssignToSubFaceChoices]]
+- [[RenderMaterial.BasicMaterialParameterNames]] — Parameter names for use in GetNamedParameter and SetNamedParameter with basic materials.
+- [[RenderMaterial.PreviewBackgroundType]] — The default scene background for the image that appears in preview panes
+- [[RenderMaterial.PreviewGeometryType]] — Geometry that appears in preview panes
+- [[RenderMaterial.StandardChildSlots]] — Defines enumerated constant values for use in <b>TextureChildSlotName</b> method. NOTE WELL - these values cannot be cha
+- [[RenderMaterialTable]]
+- [[RenderPanels]] — This class is used to extend the standard Render user interface
+- [[RenderPanels.ExtraSidePanePosition]]
+- [[RenderPanelType]] — Contains the custom user interfaces that may be provided
+- [[RenderPipeline]] — Provides facilities to a render plug-in for integrating with the standard Rhino render window. Also adds helper function
+- [[RenderPipeline.RenderReturnCode]]
+- [[RenderPlugInInfo]]
+- [[RenderPlugInList]]
+- [[RenderPrimitive]]
+- [[RenderPrimitiveList]]
+- [[RenderPrimitiveType]]
+- [[RenderPropertyChangedEvent]] — Used by Rhino.Render object property value has changed events.
+- [[RenderSettings]] — Contains settings used in rendering.
+- [[RenderSettings.EnvironmentPurpose]] — The purpose a render environment is being used for.
+- [[RenderSettings.EnvironmentUsage]] — The usage of a render environment.
+- [[RenderSettings.RenderingSources]] — Rendering source (render directly from a NamedView or Snapshot)
+- [[RenderSourceView]] — Helper class to get the correct view from the Render View Source settings.  An instance of this class is supposed to be 
+- [[RenderTabs]]
+- [[RenderTexture]]
+- [[RenderTexture.eLocalMappingType]]
+- [[RenderTexture.TextureEvaluatorFlags]]
+- [[RenderTexture.TextureGeneration]]
+- [[RenderTextureTable]]
+- [[RenderWindow]]
+- [[RenderWindow.Channel]]
+- [[RenderWindow.ChannelGPU]]
+- [[RenderWindow.ImageAdjust]] — Class to set image adjusting settings to a RenderWindow. This can't be directly created. Instead, one should use RenderW
+- [[RenderWindow.RenderSuccessCode]]
+- [[RenderWindow.StandardChannels]]
+- [[RenderWindowClonedEventArgs]]
+- [[SafeFrame]] — Safe frame
+- [[SceneServerData]] — The Scene Server Data used by the PreviewSceneServer
+- [[SceneServerDataUsage]] — SceneServerData Usage (Synchronous or Asynchronous)
+- [[SimulatedEnvironment]]
+- [[SimulatedEnvironment.BackgroundProjections]]
+- [[SimulatedTexture]]
+- [[SimulatedTexture.EnvironmentMappingModes]]
+- [[SimulatedTexture.ProjectionModes]]
+- [[Skylight]]
+- [[Sun]] — Represents the Sun on a little portion of Earth.
+- [[Sun.Accuracies]]
+- [[SupportOptions]]
+- [[SupportOptions.RdkInitialLocation]]
+- [[SupportOptions.RdkTextureSize]]
+- [[TexturedColor]] — Color4f specialization of TexturedValue.
+- [[TexturedFloat]] — float specialization of TexturedValue.
+- [[TexturedValue<T>]] — Generic class to help holding on to related values. This can be used to get data from textured content fields with the H
+- [[TextureEnvironmentMappingMode]]
+- [[TextureEvaluator]] — This is the interface to a lightweight object capable of evaluating texture color throughout uvw space.  Derive from thi
+- [[TextureGeneration]]
+- [[TextureGraphInfo]]
+- [[TextureGraphInfo.Axis]]
+- [[TextureGraphInfo.Channel]]
+- [[TextureMapping]] — Represents a texture mapping.
+- [[TextureMappingType]] — Defines enumerated constants for mapping types such as planar, cylindrical or spherical.
+- [[TextureMode]]
+- [[TextureProjectionMode]]
+- [[TextureRenderHashFlags]] — This enum is deprecated in favor of CrcRenderHashFlags.
+- [[TextureSpace]] — Texture space  When a mapping primitive is a box or a capped cylinder, there are two options for the mapping.  Either th
+- [[TextureWrapType]]
+- [[TimeZone]] — TimeZone
+- [[TwoColorRenderTexture]]
+- [[UndoRedo]] — This class contains the event for UndoRedoChanged that is fired from RDK .
+- [[Utilities]]
+- [[Utilities.ContentChooserFlags]]
+- [[Utilities.PreviewQuality]] — The quality of the rendered preview
+- [[Utilities.PreviewRenderResult]] — The preview render result
+- [[Utilities.ShowContentChooserResults]]
+- [[Variant.Types]]

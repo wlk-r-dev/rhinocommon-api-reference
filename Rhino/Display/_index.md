@@ -1,0 +1,95 @@
+# Rhino.Display
+
+## Types (90)
+
+- [[BackgroundStyle]] — Constants that define how the background of a viewport should be filled.
+- [[BlendMode]] — Defines enumerated constants for display blend modes.
+- [[CalculateBoundingBoxEventArgs]]
+- [[Color4f]] — Color defined by 4 floating point values.
+- [[ColorCMYK]] — Represents a CMYK (Cyan, Magenta, Yellow, Key) color with double precision floating point channels. CMYK colors are used
+- [[ColorGradient]]
+- [[ColorHSL]] — Represents an HSL (Hue, Saturation, Luminance) color with double precision floating point channels. HSL colors are used 
+- [[ColorHSV]] — Represents an HSV (Hue, Saturation, Value) color with double precision floating point channels. HSV colors (also sometim
+- [[ColorLAB]] — Represents a LAB (Lightness, A, B) color with double precision floating point channels. LAB colors are based on nonlinea
+- [[ColorLCH]] — Represents an LCH (Lightness, A, B) color with double precision floating point channels. LCH colors (also sometimes call
+- [[ColorRGBA]] — Represents a sRGBA (Red, Green, Blue, Alpha) color with double precision floating point channel.
+- [[ColorStop]] — Combination of a color and position. Used in defining gradient fills
+- [[ColorXYZ]] — Represents an XYZ (Hue, Saturation, Luminance) color with double precision floating point channels. XYZ colors are based
+- [[CullFaceMode]]
+- [[CullObjectEventArgs]]
+- [[CustomDisplay]] — Provides some basic (indeed, very basic) mechanisms for drawing custom geometry in viewports.
+- [[DefinedViewportProjection]] — Parallel and perspective projections that are "standard" in Rhino
+- [[DepthMode]]
+- [[DisplayBitmap]] — A bitmap resource that can be used by the display pipeline (currently only in OpenGL display).  Reuse DisplayBitmaps for
+- [[DisplayBitmapDrawList]]
+- [[DisplayConduit]]
+- [[DisplayEngine]]
+- [[DisplayMaterial]]
+- [[DisplayModeChangedEventArgs]]
+- [[DisplayModeDescription]] — Description of a how Rhino will display in a viewport. These are the modes that are listed under "Advanced display" in t
+- [[DisplayPen]] — Pen used to define stroke applied to several DisplayPipeline draw functions
+- [[DisplayPipeline]] — The display pipeline calls events during specific phases of drawing   During the drawing of a single frame the events ar
+- [[DisplayPipeline.InferenceLineType]]
+- [[DisplayPipelineAttributes]] — Represents display pipeline settings, such as "show transparency" and "show grips".
+- [[DisplayPipelineAttributes.BackfaceStyle]] — Values for changing the display of the backface (the side opposite of the surface normal direction).
+- [[DisplayPipelineAttributes.BoundingBoxDisplayMode]]
+- [[DisplayPipelineAttributes.ClippingEdgeColorUse]]
+- [[DisplayPipelineAttributes.ClippingPlaneFillColorUse]]
+- [[DisplayPipelineAttributes.ClippingShadeColorUse]]
+- [[DisplayPipelineAttributes.ContextsForDraw]]
+- [[DisplayPipelineAttributes.CurveThicknessUse]]
+- [[DisplayPipelineAttributes.DynamicDisplayUse]]
+- [[DisplayPipelineAttributes.FrameBufferFillMode]]
+- [[DisplayPipelineAttributes.GridPlaneVisibilityMode]]
+- [[DisplayPipelineAttributes.GroundPlaneUsages]]
+- [[DisplayPipelineAttributes.LightingSchema]]
+- [[DisplayPipelineAttributes.LinearWorkflowUsages]]
+- [[DisplayPipelineAttributes.LockedObjectUse]]
+- [[DisplayPipelineAttributes.MeshDisplayAttributes]]
+- [[DisplayPipelineAttributes.SubDEdgeColorUse]] — SubD edge color use
+- [[DisplayPipelineAttributes.SubDReflectionPlaneColorUse]] — SubD replection plane color use
+- [[DisplayPipelineAttributes.SubDThicknessUse]]
+- [[DisplayPipelineAttributes.SurfaceEdgeColorUse]]
+- [[DisplayPipelineAttributes.SurfaceIsoColorUse]]
+- [[DisplayPipelineAttributes.SurfaceIsoThicknessUse]]
+- [[DisplayPipelineAttributes.SurfaceNakedEdgeColorUse]]
+- [[DisplayPipelineAttributes.SurfaceNakedEdgeThicknessUse]]
+- [[DisplayPipelineAttributes.SurfaceThicknessUse]]
+- [[DisplayPipelineAttributes.ViewDisplayAttributes]]
+- [[DisplayPipelineAttributes.WorldAxesIconColorUse]]
+- [[DisplayPoint]] — A 3d point with attributes used by the display pipeline
+- [[DisplayPointAttributes]]
+- [[DisplayPointSet]]
+- [[DisplayTechnology]] — Graphics display techologies.
+- [[DrawEventArgs]]
+- [[DrawForegroundEventArgs]]
+- [[DrawFrameStages]]
+- [[DrawObjectEventArgs]]
+- [[FlairLayer]]
+- [[GradientType]] — Style of color gradient
+- [[InitFrameBufferEventArgs]]
+- [[IsometricCamera]] — Isometric camera orientation.
+- [[PageViewPropertiesChangeEventArgs]] — PageView properties change event arguments.
+- [[PageViewSpaceChangeEventArgs]] — PageView space change event arguments.
+- [[PointStyle]] — Defines styles used for drawing points.
+- [[RhinoPageView]] — A window that contains a single layout 'page'
+- [[RhinoView]] — A RhinoView represents a single "window" display of a document. A view could contain one or many RhinoViewports (many in
+- [[RhinoViewport]] — Displays geometry with a given projection. In standard modeling views there is a one to one relationship between RhinoVi
+- [[ShaderLanguage]] — Graphics Shader Language https://en.wikipedia.org/wiki/OpenGL_Shading_Language#Versions
+- [[StereoContext]]
+- [[Text3d]] — 3D aligned text with font settings.
+- [[ViewCapture]]
+- [[ViewCaptureSettings]] — Holds information required to generate high resolution output of a RhinoViewport. This is used for generating paper prin
+- [[ViewCaptureSettings.AnchorLocation]]
+- [[ViewCaptureSettings.ColorMode]]
+- [[ViewCaptureSettings.ViewAreaMapping]] — Defines how a viewport is mapped to output.
+- [[ViewEnableDrawingEventArgs]] — View enable drawing event argument.
+- [[ViewEventArgs]] — View event arguments.
+- [[ViewportType]]
+- [[ViewTypeFilter]] — Filter for view types to list
+- [[VisualAnalysisMode]] — Represents a base class for visual analysis modes.  
+This class is abstract.
+- [[VisualAnalysisMode.AnalysisStyle]] — Contains enumerated values for analysis styles, such as wireframe, texture or False colors..
+- [[VisualAnalysisMode.EdgeContinuityMode]] — Continuity mode to report
+- [[ZBiasMode]] — Biasing applied to geometry to attempt to get coplanar items to draw on top of or below other geometry
+- [[ZBufferCapture]] — Provides functionality for getting the z-buffer values from a viewport and a given display mode

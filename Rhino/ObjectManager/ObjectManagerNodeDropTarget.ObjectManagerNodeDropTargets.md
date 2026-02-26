@@ -1,0 +1,13 @@
+# ObjectManagerNodeDropTarget.ObjectManagerNodeDropTargets
+
+ObjectManagerNodeDropTarget.ObjectManagerNodeDropTargets
+ObjectManagerNodeDropTarget.ObjectManagerNodeDropTargets enum
+
+### Derived Classes:
+
+Namespace: Rhino.ObjectManager
+Values (4)
+Object = UnsafeNativeMethods.RhinoObjectManagerNodeDropTargets.Object
+View = UnsafeNativeMethods.RhinoObjectManagerNodeDropTargets.View
+Application = UnsafeNativeMethods.RhinoObjectManagerNodeDropTargets.Application
+Node = UnsafeNativeMethods.RhinoObjectManagerNodeDropTargets.Node

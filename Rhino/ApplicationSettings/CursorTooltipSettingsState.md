@@ -1,0 +1,39 @@
+# CursorTooltipSettingsState
+
+CursorTooltipSettingsState
+CursorTooltipSettingsState class
+Represents a snapshot of CursorTooltipSettings .
+
+### Derived Classes:
+
+Namespace: Rhino.ApplicationSettings
+
+## Constructors (1)
+
+CursorTooltipSettingsState()
+Initializes a new instance of the CursorTooltipSettingsState class
+
+## Properties (11)
+
+AutoSuppress
+Attempts to display only the most useful tooltip.
+BackgroundColor
+Tooltip background color.
+CommandPromptPane
+Displays the current command prompt.
+DistancePane
+Displays the distance from the last picked point.
+EnableGumballToolTips
+Turns on/off gumball tooltips
+Offset
+The x and y distances in pixels from the cursor location to the tooltip.
+OsnapPane
+Displays the current object snap selection.
+PointPane
+Displays the current construction plane coordinates.
+RelativePointPane
+Displays the relative construction plane coordinates and angle from the last picked point.
+TextColor
+Tooltip text color.
+TooltipsEnabled
+Turns on/off cursor tooltips.

@@ -1,0 +1,28 @@
+# File3dm.TableTypeFilter
+
+File3dm.TableTypeFilter
+File3dm.TableTypeFilter enum
+
+### Derived Classes:
+
+Namespace: Rhino.FileIO
+Available since: 5.9
+Values (18)
+None = UnsafeNativeMethods.ReadFileTableTypeFilter.None
+Properties = UnsafeNativeMethods.ReadFileTableTypeFilter.PropertiesTable
+Settings = UnsafeNativeMethods.ReadFileTableTypeFilter.SettingsTable
+Bitmap = UnsafeNativeMethods.ReadFileTableTypeFilter.BitmapTable
+TextureMapping = UnsafeNativeMethods.ReadFileTableTypeFilter.TextureMappingTable
+Material = UnsafeNativeMethods.ReadFileTableTypeFilter.MaterialTable
+Linetype = UnsafeNativeMethods.ReadFileTableTypeFilter.LinetypeTable
+Layer = UnsafeNativeMethods.ReadFileTableTypeFilter.LayerTable
+Group = UnsafeNativeMethods.ReadFileTableTypeFilter.GroupTable
+Font = UnsafeNativeMethods.ReadFileTableTypeFilter.FontTable
+FutureFont = UnsafeNativeMethods.ReadFileTableTypeFilter.FutureFontTable
+Dimstyle = UnsafeNativeMethods.ReadFileTableTypeFilter.DimstyleTable
+Light = UnsafeNativeMethods.ReadFileTableTypeFilter.LightTable
+Hatchpattern = UnsafeNativeMethods.ReadFileTableTypeFilter.HatchpatternTable
+InstanceDefinition = UnsafeNativeMethods.ReadFileTableTypeFilter.InstanceDefinitionTable
+ObjectTable = UnsafeNativeMethods.ReadFileTableTypeFilter.ObjectTable
+Historyrecord = UnsafeNativeMethods.ReadFileTableTypeFilter.HistoryrecordTable
+UserTable = UnsafeNativeMethods.ReadFileTableTypeFilter.UserTable

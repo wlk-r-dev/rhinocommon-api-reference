@@ -1,0 +1,33 @@
+# RenderPlugIn.RenderFeature
+
+RenderPlugIn.RenderFeature
+RenderPlugIn.RenderFeature enum
+
+### Derived Classes:
+
+Namespace: Rhino.PlugIns
+Available since: 5.0
+Values (23)
+Materials = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.Materials
+Environments = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.Environments
+Textures = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.Textures
+PostEffects = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.PostEffects
+Sun = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.Sun
+CustomRenderMeshes = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.CustomRenderMeshes
+Decals = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.Decals
+GroundPlane = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.GroundPlane
+SkyLight = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.SkyLight
+CustomDecalProperties = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.CustomDecalProperties
+LinearWorkflow = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.LinearWorkflow
+Exposure = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.Exposure
+ShadowOnlyGroundPlane = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.ShadowOnlyGroundPlane
+RenderBlowup = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.RenderBlowup
+RenderWindow = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.RenderWindow
+RenderInWindow = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.RenderInWindow
+FocalBlur = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.RenderFocalBlur
+RenderArctic = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.RenderArctic
+RenderViewSource = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.RenderViewSource
+CustomSkylightEnvironment = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.CustomSkylightEnvironment
+CustomReflectionEnvironment = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.CustomReflectionEnvironment
+RenderChannels = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.RenderChannels
+LightMaterials = UnsafeNativeMethods.CRhinoRenderPlugInFeatures.LightMaterials

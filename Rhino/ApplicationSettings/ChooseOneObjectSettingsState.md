@@ -1,0 +1,43 @@
+# ChooseOneObjectSettingsState
+
+ChooseOneObjectSettingsState
+ChooseOneObjectSettingsState class
+Represents a snapshot of ChooseOneObjectSettings .
+
+### Derived Classes:
+
+Namespace: Rhino.ApplicationSettings
+Available since: 8.0
+
+## Properties (15)
+
+AutomaticResize
+AutomaticResize
+DynamicHighlight
+DynamicHighlight
+FollowCursor
+FollowCursor
+HighlightColor
+HighlightColor
+MaxAutoResizeItems
+MaxAutoResizeItems
+ShowAllOption
+ShowAllOption
+ShowObjectColor
+ShowObjectColor
+ShowObjectLayer
+ShowObjectLayer
+ShowObjectName
+ShowObjectName
+ShowObjectType
+ShowObjectType
+ShowObjectTypeDetails
+ShowObjectTypeDetails
+ShowTitlebarAndBorder
+ShowTitlebarAndBorder
+UseCustomColor
+UseCustomColor
+XOffset
+XOffset
+YOffset
+YOffset

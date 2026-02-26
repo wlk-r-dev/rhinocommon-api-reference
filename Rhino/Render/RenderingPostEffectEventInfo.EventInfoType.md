@@ -1,0 +1,14 @@
+# RenderingPostEffectEventInfo.EventInfoType
+
+RenderingPostEffectEventInfo.EventInfoType
+RenderingPostEffectEventInfo.EventInfoType enum
+
+### Derived Classes:
+
+Namespace: Rhino.Render
+Values (5)
+Document = UnsafeNativeMethods.RhRdkRenderingPostEffects_EventInfo_Type.Document
+On = UnsafeNativeMethods.RhRdkRenderingPostEffects_EventInfo_Type.On
+Position = UnsafeNativeMethods.RhRdkRenderingPostEffects_EventInfo_Type.Position
+Unknown = UnsafeNativeMethods.RhRdkRenderingPostEffects_EventInfo_Type.Unknown
+Param = UnsafeNativeMethods.RhRdkRenderingPostEffects_EventInfo_Type.Param

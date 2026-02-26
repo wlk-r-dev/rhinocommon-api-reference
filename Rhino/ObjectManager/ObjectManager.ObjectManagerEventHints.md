@@ -1,0 +1,13 @@
+# ObjectManager.ObjectManagerEventHints
+
+ObjectManager.ObjectManagerEventHints
+ObjectManager.ObjectManagerEventHints enum
+
+### Derived Classes:
+
+Namespace: Rhino.ObjectManager
+Values (4)
+None = UnsafeNativeMethods.RhinoEventWatcherObjectManagerHints.None
+SelectionChanged = UnsafeNativeMethods.RhinoEventWatcherObjectManagerHints.SelectionChanged
+QuickAccessPropertyChanged = UnsafeNativeMethods.RhinoEventWatcherObjectManagerHints.QuickAccessPropertyChanged
+RebuildRequired = UnsafeNativeMethods.RhinoEventWatcherObjectManagerHints.RebuildRequired

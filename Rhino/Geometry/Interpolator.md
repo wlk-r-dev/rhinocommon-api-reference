@@ -1,0 +1,168 @@
+# Interpolator
+
+Interpolator
+Interpolator class
+Exposes a set of standard numeric interpolation algorithms.
+**Inheritence: RhinoList<double>→Interpolator**
+
+
+### Derived Classes:
+
+Namespace: Rhino.Geometry
+
+## Constructors (10)
+
+Interpolator()
+Constructs a new, empty Interpolator.
+Interpolator(IEnumerable<double> collection)
+Constructs an Interpolator from a collection of numbers.
+Interpolator(int amount, double defaultValue)
+Constructs a new Interpolator with a specified amount of numbers.
+Interpolator(int initialCapacity)
+Constructs an empty Interpolator with a certain capacity.
+Interpolator(RhinoList<double> list)
+Copy all the numbers from an existing RhinoList.
+RhinoList<T>()
+Initializes a new, empty list.
+RhinoList<T>(IEnumerable<T> collection)
+Initializes this list as a shallow duplicate of another list, array or any other enumerable set of T.
+RhinoList<T>(int amount, T defaultValue)
+Initializes a new list with a specified amount of values.
+RhinoList<T>(int initialCapacity)
+Initializes an empty list with a certain capacity.
+RhinoList<T>(RhinoList<T> list)
+Initializes an new list by shallow duplicating another list.
+
+## Properties (7)
+
+Capacity
+Gets or sets the total number of elements the internal data structure can hold without resizing.
+Count
+Gets the number of elements actually contained in the List.
+Cyclical
+Gets or sets a value indicating whether or not the values inside this Interpolator are to be treated as cyclical (i.e. circular).
+First
+Gets or sets the first item in the list. This is synonymous to calling List[0].
+Item
+Gets or sets the element at the specified index.
+Last
+Gets or sets the last item in the list. This is synonymous to calling List[Count-1].
+NullCount
+Gets the number of None references (Nothing in Visual Basic) in this list. If T is a ValueType, this property always return zero.
+
+## Methods (57)
+
+Add(T item)
+Adds an object to the end of the List.
+AddRange(IEnumerable<T> collection)
+Adds the elements of the specified collection to the end of the List.
+AddRange(IEnumerable collection)
+Adds the elements of the specified collection to the end of the List.
+AsReadOnly()
+Constructs a read-only wrapper of this class.
+BinarySearch(Int32 index,Int32 count, T item, IComparer<T> comparer)
+Searches the entire sorted List for an element using the specified comparer and returns the zero-based index of the element.
+BinarySearch(T item, IComparer<T> comparer)
+Searches the entire sorted List for an element using the specified comparer and returns the zero-based index of the element.
+BinarySearch(T item)
+Searches the entire sorted List for an element using the default comparer and returns the zero-based index of the element.
+Clear()
+Removes all elements from the List.
+Contains(T item)
+Determines whether an element is in the List.
+ConvertAll(Converter<T, TOutput> converter)
+Aggregates all results of a conversion function over this table into a new list.
+CopyTo(Int32 index, T[] array,Int32 arrayIndex,Int32 count)
+Copies a range of elements from the List to a compatible one-dimensional array, starting at the specified index of the target array.
+CopyTo(T[] array,Int32 arrayIndex)
+Copies the entire List to a compatible one-dimensional array, starting at the specified index of the target array.
+CopyTo(T[] array)
+Copies the entire List to a compatible one-dimensional array, starting at the beginning of the target array.
+Duplicate()
+Returns a shallow copy of this instance. If the generic type is comprised of only value types (struct, enum, ptr), then the result will be a deep copy.
+Exists(Predicate<T> match)
+Determines whether the List contains elements that match the conditions defined by the specified predicate.
+Find(Predicate<T> match)
+Searches for an element that matches the conditions defined by the specified predicate, and returns the first occurrence within the entire List.
+FindAll(Predicate<T> match)
+Retrieves all the elements that match the conditions defined by the specified predicate.
+FindIndex(Predicate<T> match)
+Searches for an element that matches the conditions defined by the specified predicate, and returns the zero-based index of the first occurrence within the entire List.
+FindIndex(Int32 startIndex, Predicate<T> match)
+Searches for an element that matches the conditions defined by the specified predicate, and returns the zero-based index of the first occurrence within the entire List.
+FindIndex(Int32 startIndex,Int32 count, Predicate<T> match)
+Searches for an element that matches the conditions defined by the specified predicate, and returns the zero-based index of the first occurrence within the range of elements in the List that extends from the specified index to the last element.
+FindLast(Predicate<T> match)
+Searches for an element that matches the conditions defined by the specified predicate, and returns the last occurrence within the entire List.
+FindLastIndex(Predicate<T> match)
+Searches for an element that matches the conditions defined by the specified predicate, and returns the zero-based index of the last occurrence within the entire List.
+FindLastIndex(Int32 startIndex, Predicate<T> match)
+Searches for an element that matches the conditions defined by the specified predicate, and returns the zero-based index of the last occurrence within the entire List.
+FindLastIndex(Int32 startIndex,Int32 count, Predicate<T> match)
+Searches for an element that matches the conditions defined by the specified predicate, and returns the zero-based index of the last occurrence within the entire List.
+ForEach(Action<T> action)
+Performs the specified action on each element of the List.
+GetEnumerator()
+Constructs an enumerator that is capable of iterating over all items in this list.
+GetRange(Int32 index,Int32 count)
+Constructs a shallow copy of a range of elements in the source List.
+IndexOf(T item,Int32 index,Int32 count)
+Searches for the specified object and returns the zero-based index of the first occurrence within the range of elements in the List that starts at the specified index and contains the specified number of elements.
+IndexOf(T item,Int32 index)
+Searches for the specified object and returns the zero-based index of the first occurrence within the range of elements in the List that extends from the specified index to the last element.
+IndexOf(T item)
+Searches for the specified object and returns the zero-based index of the first occurrence within the entire List.
+Insert(Int32 index, T item)
+Inserts an element into the List at the specified index.
+InsertRange(Int32 index, IEnumerable<T> collection)
+Inserts the elements of a collection into the List at the specified index.
+InterpolateCatmullRom(Double t)
+Sample the list of numbers with Catmull-Rom interpolation.
+InterpolateCosine(Double t)
+Sample the list of numbers with cosine interpolation.
+InterpolateCubic(Double t)
+Sample the list of numbers with cubic interpolation.
+InterpolateLinear(Double t)
+Sample the list of numbers with linear interpolation.
+InterpolateNearestNeighbour(Double t)
+Sample the list of numbers with Nearest Neighbor interpolation.
+LastIndexOf(T item,Int32 index,Int32 count)
+Searches for the specified object and returns the zero-based index of the last occurrence within the range of elements in the List that contains the specified number of elements and ends at the specified index.
+LastIndexOf(T item,Int32 index)
+Searches for the specified object and returns the zero-based index of the last occurrence within the range of elements in the List that extends from the first element to the specified index.
+LastIndexOf(T item)
+Searches for the specified object and returns the zero-based index of the last occurrence within the entire List.
+RemapIndex(Int32 index)
+Remap an index in the infinite range onto the List index range.
+Remove(T item)
+Removes the first occurrence of a specific object from the List.
+RemoveAll(Predicate<T> match)
+Removes the all the elements that match the conditions defined by the specified predicate.
+RemoveAt(Int32 index)
+Removes the element at the specified index of the List.
+RemoveNulls()
+Removes all elements from the List that are None references (Nothing in Visual Basic). This function will not do anything if T is not a Reference type.
+RemoveRange(Int32 index,Int32 count)
+Removes a range of elements from the List.
+Reverse()
+Reverses the order of the elements in the entire List.
+Reverse(Int32 index,Int32 count)
+Reverses the order of the elements in the specified range.
+Sort()
+Sorts the elements in the entire List using the default comparer.
+Sort(Comparison<T> comparison)
+Sorts the elements in the entire list using the specified comparer.
+Sort(IComparer<T> comparer)
+Sorts the elements in the entire list using the specified System.Comparison(T)
+Sort(Double[] keys)
+Sort this list based on a list of numeric keys of equal length. The keys array will not be altered.
+Sort(Int32 index,Int32 count, IComparer<T> comparer)
+Sorts the elements in a range of elements in list using the specified comparer.
+Sort(Int32[] keys)
+Sort this list based on a list of numeric keys of equal length. The keys array will not be altered.
+ToArray()
+Constructs an array that contains all items in this list.
+TrimExcess()
+Sets the capacity to the actual number of elements in the List, if that number is less than a threshold value.
+TrueForAll(Predicate<T> match)
+Determines whether every element in the List matches the conditions defined by the specified predicate.
